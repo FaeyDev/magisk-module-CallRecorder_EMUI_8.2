@@ -1,0 +1,7 @@
+id=callrecorder
+name=Call Recorder for Huawei devices running EMUI 8.2
+version=v1
+versionCode=1
+author=KilroyStyx
+description=Call recordings can be found in the Recorder app or in the Dialer Settings
+minMagisk=17000
